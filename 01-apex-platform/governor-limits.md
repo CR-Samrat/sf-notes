@@ -286,4 +286,3 @@ I almost always choose `Queueable` over `@future` because `@future` only accepts
 ## 8. References and my repos
 - **Salesforce Apex Developer Guide:** *Execution Governors and Limits* (`developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm`)
 - **Trailhead:** *Apex Basics & Database* / *Asynchronous Apex* modules
-- **Related project repo:** *(Add your GitHub link here)*
