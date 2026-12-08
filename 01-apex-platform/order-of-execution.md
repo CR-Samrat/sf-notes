@@ -32,6 +32,10 @@ A useful way to understand the process is:
 
 ## 3. What to cover
 
+![Salesforce Order of Execution Flowchart](./images/Salesforce_Order_of_Execution_Cheat_Sheet.png)
+
+*Figure: Visual representation of Salesforce Order of Execution.*
+
 ### 3.1 Standard order of execution
 
 The following is the server-side sequence documented in the Apex Developer Guide for record `insert`, `update`, and `upsert` operations. Not every step applies to every object or request.
